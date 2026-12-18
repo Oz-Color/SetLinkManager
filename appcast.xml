@@ -3,6 +3,17 @@
   <channel>
     <title>Set Link Manager</title>
     <item>
+      <title>Version 3.1.6</title>
+      <pubDate>Fri, 18 Dec 2026 17:14:08 GMT</pubDate>
+      <sparkle:version>3.1.6</sparkle:version>
+      <sparkle:shortVersionString>3.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul><li>Add Devices (Ping page): wildcards in names and addresses (Cam A, Cam B… at .50, .51…), and every device previewed and editable before adding.</li><li>Fixed icon in macOS Dark style.</li><li>A wired unit with roaming on that goes silent now tells you why: it&#x27;s looking for its AP. Power the AP or switch the unit to AP.</li><li>Units sharing one center frequency no longer get a ⚠️ warning: one frequency in common is enough to link.</li><li>Help: corrected link rules (same network name and password link without pairing) and a clearer Roaming explanation.</li><li>Fewer warnings.</li><li>Hover help no longer closes after a second, and the texts are shorter.</li><li>Smoother graphs, using less CPU; pages switch instantly.</li><li>Various ergonomic changes.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/Oz-Color/SetLinkManager/releases/download/v3.1.6/Set-Link-Manager.dmg" length="6929699" type="application/octet-stream" sparkle:edSignature="6vF33QOIl4KIX8hYxFGMf3IsdvNKXp7AEImTV//6sQ/Dq97Ve5M7cg8vZYUo9nevdU8ZALlCLO7Gu+3NjWAJCQ=="/>
+    </item>
+    <item>
       <title>Version 3.1.5</title>
       <pubDate>Sun, 13 Dec 2026 15:53:44 GMT</pubDate>
       <sparkle:version>3.1.5</sparkle:version>
